@@ -34,6 +34,12 @@
 # Visual Studio cache directory
 .vs/
 
+# JetBrains IDEs (Rider/IntelliJ)
+.idea/
+*.iml
+*.ipr
+*.iws
+
 # Gradle cache directory
 .gradle/
 
